@@ -7,7 +7,7 @@ def calcular_horas_semanales(horas):
 
 def clasificar_jornada(total_horas):
     if total_horas > 40:
-       return "sobretiempo"
+        return "sobretiempo"
     else:
        return "horario estandar"
 
@@ -20,11 +20,11 @@ recursos = [
 ]
 
 print("REPORTE DE HORAS TRABAJADAS")
-PRINT("-" * 40)
+print("-" * 40)
 
 for recurso in recursos:
-    nombre = resurso[0]
-    horas = recursos[1:]
+    nombre = recurso[0]
+    horas = recurso[1:]
 
     total = calcular_horas_semanales(horas)
     clasificacion = clasificar_jornada(total)
@@ -32,4 +32,4 @@ for recurso in recursos:
     print(f"Nombre:  {nombre}")
     print(f"total horas semanales: {total}") 
     print(f"clasificacion: {clasificacion}")
-    print("-" * 40
+    print("-" * 40)
